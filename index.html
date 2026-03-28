@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravinder Singh | Sales Leadership & Global Business Development</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #fcfcfd;
+            color: #1a1a1b;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        .card-shadow:hover {
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.12);
+            transform: translateY(-4px);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .dot-pattern {
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: #e5e7eb;
+        }
+        @media (max-width: 768px) {
+            .timeline-line {
+                left: 20px;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-header">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <span class="text-xl font-bold tracking-tight text-blue-600">RAVINDER<span class="text-slate-900">SINGH</span></span>
+            <div class="hidden md:flex space-x-8 font-medium text-sm text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Experience</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills & Stack</a>
+                <a href="#education" class="hover:text-blue-600 transition">Education</a>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2.5 rounded-full hover:bg-blue-700 transition">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 md:pt-48 md:pb-32 px-6 dot-pattern">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold text-blue-700 bg-blue-50 rounded-full">Sales Leadership & Revenue Growth</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Driving <span class="gradient-text">Global Sales</span> Operations.
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 leading-relaxed max-w-lg">
+                    Team Lead at <strong>Deel</strong>. Specialist in EOR & PEO markets with a proven track record of scaling revenue from $0 to $100k ARR and managing high-performing global BDR/SDR teams.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#experience" class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-lg">View Career Track</a>
+                    <div class="flex items-center gap-4 px-4">
+                        <span class="flex h-3 w-3 rounded-full bg-green-500 animate-pulse"></span>
+                        <span class="text-sm font-medium text-slate-500">Currently leading GSC at Deel</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full aspect-square bg-slate-200 rounded-[2rem] overflow-hidden relative z-10">
+                    <!-- PORTRAIT PLACEHOLDER -->
+                    <img src="images/dp.jpeg" alt="Ravinder Singh Portrait" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-blue-600 rounded-[2rem] -z-10"></div>
+                
+                <!-- Floating Metric Card -->
+                <div class="absolute -left-6 bottom-12 bg-white p-6 rounded-2xl shadow-2xl z-20 border border-slate-100 hidden lg:block">
+                    <div class="flex items-center gap-4">
+                        <div class="p-3 bg-blue-100 rounded-lg">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold">$100k+</p>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider">ARR Scaled</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Metrics Strip -->
+    <section class="bg-white py-12 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <p class="text-3xl md:text-4xl font-extrabold text-blue-600">16%</p>
+                    <p class="text-sm font-semibold text-slate-500 mt-2">Conversion Rate</p>
+                </div>
+                <div>
+                    <p class="text-3xl md:text-4xl font-extrabold text-blue-600">160+</p>
+                    <p class="text-sm font-semibold text-slate-500 mt-2">Weekly Booked Calls</p>
+                </div>
+                <div>
+                    <p class="text-3xl md:text-4xl font-extrabold text-blue-600">100%</p>
+                    <p class="text-sm font-semibold text-slate-500 mt-2">Quality Accuracy</p>
+                </div>
+                <div>
+                    <p class="text-3xl md:text-4xl font-extrabold text-blue-600">9+</p>
+                    <p class="text-sm font-semibold text-slate-500 mt-2">Global Markets Launched</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective Section -->
+    <section class="py-24 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <h2 class="text-3xl font-bold mb-8">Career Focus</h2>
+                <p class="text-lg text-slate-600 leading-relaxed italic">
+                    "Highly motivated and confident individual with a successful track record of making online campaigns profitable. Possessing solid exposure to Sales and related disciplines with background experience in emerging trends and evolving strategies to continually improve the Sales process."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold mb-4">Professional Roadmap</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">A comprehensive history of driving growth and leading teams across SaaS, EdTech, and Telecom sectors.</p>
+            </div>
+
+            <div class="relative">
+                <div class="timeline-line"></div>
+
+                <!-- Deel - Current -->
+                <div class="relative mb-24 grid md:grid-cols-2 gap-12 items-start">
+                    <div class="md:text-right">
+                        <div class="inline-block px-4 py-1 bg-blue-600 text-white rounded-lg text-sm font-bold mb-4">March 2023 — Present</div>
+                        <h3 class="text-3xl font-bold">Deel</h3>
+                        <p class="text-blue-600 font-bold text-lg">Team Lead - Global Service Centre</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-xl relative">
+                        <div class="absolute top-8 -left-3 md:-left-15 w-6 h-6 rounded-full bg-blue-600 border-4 border-white shadow-lg hidden md:block"></div>
+                        <h4 class="font-bold text-slate-900 mb-4">Key Leadership Contributions:</h4>
+                        <ul class="space-y-4 text-slate-600 text-sm">
+                            <li class="flex gap-3">
+                                <span class="text-blue-600 mt-1">•</span>
+                                <span>Lead and mentor a team of BDRs and SDRs to achieve outreach and pipeline generation targets across global markets.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-600 mt-1">•</span>
+                                <span>Conduct performance reviews, quality assessments, and one-on-one coaching to improve messaging and lead conversion.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-600 mt-1">•</span>
+                                <span>Developed tailored training sessions on prospecting strategies and tech stack (Apollo, Lusha, Salesforce).</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-600 mt-1">•</span>
+                                <span>Oversight of quality checks with 100% accuracy rate for qualified leads.</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6 pt-6 border-t border-slate-100 flex gap-2 flex-wrap">
+                            <span class="px-3 py-1 bg-slate-100 text-xs font-bold rounded">Salesforce</span>
+                            <span class="px-3 py-1 bg-slate-100 text-xs font-bold rounded">Apollo.io</span>
+                            <span class="px-3 py-1 bg-slate-100 text-xs font-bold rounded">Leadership</span>
+                            <span class="px-3 py-1 bg-slate-100 text-xs font-bold rounded">EOR/PEO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mercans -->
+                <div class="relative mb-24 grid md:grid-cols-2 gap-12 items-start">
+                    <div class="md:order-2">
+                        <div class="inline-block px-4 py-1 bg-slate-200 text-slate-700 rounded-lg text-sm font-bold mb-4">Nov 2022 — March 2023</div>
+                        <h3 class="text-3xl font-bold">Mercans</h3>
+                        <p class="text-blue-600 font-bold text-lg">Account Executive - NAM Region</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg relative md:order-1">
+                        <div class="absolute top-8 -right-3 md:-right-15 w-6 h-6 rounded-full bg-slate-300 border-4 border-white shadow-lg hidden md:block"></div>
+                        <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                            Built and led high-performing teams of EOR specialists, providing ongoing coaching and mentoring. Managed client onboarding and contract negotiations for PEO services.
+                        </p>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Possess deep understanding of local labor laws, employment regulations, and HR best practices in designated countries.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Ontop -->
+                <div class="relative mb-24 grid md:grid-cols-2 gap-12 items-start">
+                    <div class="md:text-right">
+                        <div class="inline-block px-4 py-1 bg-slate-200 text-slate-700 rounded-lg text-sm font-bold mb-4">Dec 2021 — Nov 2022</div>
+                        <h3 class="text-3xl font-bold">Ontop</h3>
+                        <p class="text-blue-600 font-bold text-lg">Senior Account Executive</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg relative">
+                        <div class="absolute top-8 -left-3 md:-left-15 w-6 h-6 rounded-full bg-slate-300 border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-2">APAC Market Expansion</h4>
+                                <p class="text-slate-600 text-sm">Launched Singapore, Indonesia, Malaysia, Philippines, South Korea, Japan, China, Australia, and Thailand markets in <span class="font-bold text-blue-600">less than 3 months.</span></p>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-blue-50 p-4 rounded-xl">
+                                    <p class="text-xl font-bold text-blue-700">$100k</p>
+                                    <p class="text-[10px] uppercase tracking-wider font-bold text-blue-500">ARR Growth</p>
+                                </div>
+                                <div class="bg-blue-50 p-4 rounded-xl">
+                                    <p class="text-xl font-bold text-blue-700">80</p>
+                                    <p class="text-[10px] uppercase tracking-wider font-bold text-blue-500">Weekly SQLs/Market</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extramarks & Byjus -->
+                <div class="relative mb-24 grid md:grid-cols-2 gap-12 items-start">
+                    <div class="md:order-2">
+                        <div class="inline-block px-4 py-1 bg-slate-200 text-slate-700 rounded-lg text-sm font-bold mb-4">2020 — 2021</div>
+                        <h3 class="text-2xl font-bold">EdTech Leadership</h3>
+                        <p class="text-slate-500 font-medium text-sm">Extramarks & BYJU'S</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg relative md:order-1">
+                        <div class="absolute top-8 -right-3 md:-right-15 w-6 h-6 rounded-full bg-slate-300 border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="space-y-4 text-sm text-slate-600">
+                            <div>
+                                <p class="font-bold text-slate-800">Assistant Manager @ Extramarks</p>
+                                <p>Executed discovery calls, demos, and school visitations. Managed team pipeline and CRM updates.</p>
+                            </div>
+                            <div class="pt-4 border-t border-slate-50">
+                                <p class="font-bold text-slate-800">Business Development @ BYJU'S</p>
+                                <p>Responsible for generating demos via cold calling and home visits. Handled end-to-end sales and financial products.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vodafone Idea -->
+                <div class="relative mb-8 grid md:grid-cols-2 gap-12 items-start">
+                    <div class="md:text-right">
+                        <div class="inline-block px-4 py-1 bg-slate-200 text-slate-700 rounded-lg text-sm font-bold mb-4">April 2016 — Dec 2019</div>
+                        <h3 class="text-2xl font-bold">Vodafone Idea Limited</h3>
+                        <p class="text-slate-500 font-medium text-sm">Sales Representative</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg relative">
+                        <div class="absolute top-8 -left-3 md:-left-15 w-6 h-6 rounded-full bg-slate-300 border-4 border-white shadow-lg hidden md:block"></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Increased merchant outlets in specific regions. Responsible for secondary recharge sales, top-ups, and managing CMS, CRN, and SOGA strategies to boost regional sales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tech Stack -->
+    <section id="skills" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-3 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Expertise & Tech Stack</h2>
+                    <p class="text-slate-400 mb-8">Leveraging a premium enterprise toolset to automate prospecting, enrich data, and manage global client lifecycles.</p>
+                    <div class="space-y-6">
+                        <div class="p-6 bg-slate-800 rounded-2xl">
+                            <h4 class="font-bold text-blue-400 mb-3 text-sm uppercase tracking-widest">Industry Knowledge</h4>
+                            <p class="text-sm leading-relaxed text-slate-300">In-depth knowledge of local labour laws, employment regulations, and HR best practices (PEO/EOR services).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 grid md:grid-cols-2 gap-8">
+                    <!-- CRM -->
+                    <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">CRMs Managed</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Salesforce</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">HubSpot</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">LeadSquared</span>
+                        </div>
+                    </div>
+                    <!-- Tools -->
+                    <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">Sales Intelligence</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Apollo.io</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Lusha</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Ample Market</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Outreach.io</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">LinkedIn Sales Navigator</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Crunchbase</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Cognism</span>
+                            <span class="px-3 py-1 bg-slate-700 rounded text-xs font-bold">Zoominfo</span>
+                        </div>
+                    </div>
+                    <!-- Competencies -->
+                    <div class="md:col-span-2 bg-blue-600 p-8 rounded-3xl">
+                        <h4 class="text-xl font-bold mb-4">Core Sales Disciplines</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-bold uppercase tracking-widest">
+                            <div class="border border-blue-400 p-3 rounded-xl text-center">Cold Outreach</div>
+                            <div class="border border-blue-400 p-3 rounded-xl text-center">B2B Strategy</div>
+                            <div class="border border-blue-400 p-3 rounded-xl text-center">Discovery Calls</div>
+                            <div class="border border-blue-400 p-3 rounded-xl text-center">Market Scaling</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics -->
+    <section id="education" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Academic Background</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-left max-w-4xl mx-auto">
+                <div class="p-8 border border-slate-100 rounded-3xl card-shadow bg-white">
+                    <p class="text-blue-600 font-bold mb-2">2020 — 2022</p>
+                    <h4 class="text-xl font-bold mb-1">Master of Business Administration</h4>
+                    <p class="text-slate-500 font-medium">Lucknow University, Lucknow</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-3xl card-shadow bg-white">
+                    <p class="text-blue-600 font-bold mb-2">2017 — 2020</p>
+                    <h4 class="text-xl font-bold mb-1">Bachelor of Commerce</h4>
+                    <p class="text-slate-500 font-medium">Lucknow University, Lucknow</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-3xl card-shadow bg-white">
+                    <p class="text-blue-600 font-bold mb-2">2014 — 2016</p>
+                    <h4 class="text-xl font-bold mb-1">Intermediate</h4>
+                    <p class="text-slate-500 font-medium">JAC Board</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-3xl card-shadow bg-white">
+                    <p class="text-blue-600 font-bold mb-2">2012 — 2014</p>
+                    <h4 class="text-xl font-bold mb-1">High School</h4>
+                    <p class="text-slate-500 font-medium">Avadh Collegiate, CBSE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-blue-600 rounded-[3rem] p-12 md:p-20 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-12 opacity-10">
+                    <svg class="w-64 h-64" fill="currentColor" viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 4l-9 5-9-5V5l9 5 9-5v2z"></path></svg>
+                </div>
+                <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">Let's build something big.</h2>
+                        <p class="text-blue-100 text-lg mb-8 max-w-md">Looking for sales leadership that translates into actual revenue? I'm currently based in New Delhi, India, but operate globally.</p>
+                        <div class="space-y-4 font-medium">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <a href="mailto:loveyousardarji@gmail.com" class="hover:underline">loveyousardarji@gmail.com</a>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                </div>
+                                <span>+91 7209908499</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                                </div>
+                                <a href="https://www.linkedin.com/in/ravindersinghsdr/" target="_blank" class="hover:underline">Connect on LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-[2rem] text-slate-900 shadow-2xl">
+                        <h4 class="text-xl font-bold mb-6">Quick Message</h4>
+                        <form onsubmit="event.preventDefault(); document.getElementById('success-msg').classList.remove('hidden');" class="space-y-4">
+                            <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                            <input type="email" placeholder="Work Email" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                            <textarea placeholder="How can I help you?" rows="4" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-600 transition"></textarea>
+                            <button class="w-full bg-blue-600 text-white font-bold py-4 rounded-xl hover:bg-blue-700 transition">Send Inquiry</button>
+                            <p id="success-msg" class="hidden text-center text-sm font-bold text-green-600 mt-2">Message sent successfully!</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-100 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center text-sm text-slate-500">
+            <p class="font-bold text-slate-900 mb-2 uppercase tracking-widest">Ravinder Singh</p>
+            <p>New Delhi, India | Specialist in Global B2B Revenue Growth</p>
+            <p class="mt-8 text-xs">© 2026 Ravinder Singh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
